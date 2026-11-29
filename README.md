@@ -17,5 +17,5 @@ tokenization, lemmatization, and stopword removal that preserves negation words 
 
 Method 2 fine-tunes pretrained DistilBERT
 With a classification head. 
-DistilBERT will retain contextual wording and use its pretrained tokenizer, checkpo (It-specific casing, and a documented
+DistilBERT will retain contextual wording and use its pretrained tokenizer, checkpoint-specific casing, and a documented
 maximum input length.
