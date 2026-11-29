@@ -1,5 +1,6 @@
 # Natural-Language-Processing-
 This Repository includes our NLP Sentiment Analysis Project using IMDB reviews 
+By Faris Mohammed AlEid 2240006339 and Sajad Abdulkareem AlSalem 2240007190
 
 The main target for this project is to accurately be able to clasify movie reviews as negative or positive with strong emphasis on negation words while comparing DistilBert (Lighter version of BERT Pre-trained model)
 and a traditional classifier 
